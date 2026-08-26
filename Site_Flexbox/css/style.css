@@ -1,0 +1,337 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* --- LOGOTIPO CSS --- */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo-icone {
+    background: linear-gradient(135deg, aqua, #3b82f6);
+    color: #0f172a;
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 1.2rem;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.logo-texto {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo-destaque {
+    color: aqua;
+}
+
+/* --- HEADER --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #111827;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.links {
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+    color: aqua;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    color: rgb(255, 54, 54);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 50px;
+    gap: 40px;
+    flex-wrap: wrap;
+    background-color: #1e293b;
+}
+
+.hero-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero-texto h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+}
+
+.hero-texto p {
+    color: #cbd5e1;
+    font-size: 1.1rem;
+}
+
+.hero-imagem {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-imagem img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+    object-fit: cover;
+}
+
+.botao {
+    background-color: aqua;
+    color: #111827;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.botao:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* --- SERVIÇOS --- */
+.servicos {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.servicos h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: aqua;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    flex: 1;
+    min-width: 260px;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icone {
+    font-size: 2.5rem;
+}
+
+.card h3 {
+    color: #ffffff;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* --- SOBRE NÓS --- */
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 50px;
+    background-color: #1e293b;
+    flex-wrap: wrap;
+}
+
+.sobre-imagem {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.sobre-texto {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sobre-texto h2 {
+    font-size: 2rem;
+    color: aqua;
+}
+
+.sobre-texto p {
+    color: #cbd5e1;
+}
+
+/* --- CONTATO --- */
+.contato {
+    padding: 80px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.contato h2 {
+    font-size: 2rem;
+    color: aqua;
+}
+
+.contato p {
+    color: #cbd5e1;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+    background-color: #1e293b;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    color: #f8fafc;
+    font-size: 0.9rem;
+}
+
+.campo input, .campo textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-size: 1rem;
+    outline: none;
+}
+
+.campo input:focus, .campo textarea:focus {
+    border-color: aqua;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #0b0f19;
+    padding: 40px 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid #1e293b;
+}
+
+.footer-info p {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 20px;
+}
+
+.redes-sociais a {
+    color: #f8fafc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.redes-sociais a:hover {
+    color: aqua;
+}
+
+.copyright p {
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+/* RESPONSIVIDADE PARA TELAS PEQUENAS */
+@media (max-width: 768px) {
+    header, .hero, .servicos, .sobre, .contato, footer {
+        padding: 40px 20px;
+    }
+    
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
